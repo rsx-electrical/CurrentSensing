@@ -1,6 +1,6 @@
 LTspice 24.1.10 for Windows
-Circuit: C:\Users\navee\OneDrive\Documents\LTspice\RSX CURRENT SENSNING BOARD.net
-Start Time: Wed Nov  4 16:49:18 2026
+Circuit: C:\Users\navee\OneDrive\Documents\RSX SHARED\Current Sensing Board\CurrentSensing\RSX CURRENT SENSNING BOARD.net
+Start Time: Wed Dec  2 22:04:14 2026
 solver = Normal
 Maximum thread count: 8
 tnom = 27
@@ -26,10 +26,10 @@ Gmin = 2.70769e-13
 Gmin = 0
 Gmin stepping succeeded in finding the operating point.
 
-Total elapsed time: 0.625 seconds.
+Total elapsed time: 0.284 seconds.
 
 Files loaded:
-C:\Users\navee\OneDrive\Documents\LTspice\RSX CURRENT SENSNING BOARD.net
+C:\Users\navee\OneDrive\Documents\RSX SHARED\Current Sensing Board\CurrentSensing\RSX CURRENT SENSNING BOARD.net
 C:\Users\navee\AppData\Local\LTspice\lib\cmp\standard.mos
 C:\Users\navee\AppData\Local\LTspice\lib\sub\LTC.lib
 
